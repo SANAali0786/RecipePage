@@ -1,0 +1,105 @@
+body{
+  background-color: rgb(255, 238, 217);
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+ 
+}
+.container{
+  width: 60%;
+  height: 230vh;
+  background-color: white;
+  border: 2px solid white;
+  border-radius: 20px;
+  margin: auto;
+  padding: 20px;  
+  align-items: center;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+.recipe-image{
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 20px;
+ 
+}
+h1{
+    font-family: "ABeeZee", sans-serif;
+  font-weight: bolder;
+  font-size: 40px;
+}
+.p1{
+    font-family: "ABeeZee", sans-serif;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.card{
+  width:100%;
+  height:190px;
+  background-color:#fef1f5;
+  border:2px solid #fef1f5;
+  border-radius:15px;
+}
+
+h3{
+    font-family: "ABeeZee", sans-serif;
+    font-size: 24px;
+    margin-left: 20px;
+    padding-top: 15px;
+    color: rgb(153, 14, 128);
+}
+.ul1{
+    font-family: "ABeeZee", sans-serif;
+    font-size: 16px;
+    margin-left: 40px;
+    font-weight: normal;
+      line-height: 1.6;
+}
+h2{
+  font-family: "ABeeZee", sans-serif; 
+  font-size: 32px;
+  color: rgb(156, 59, 76);
+
+}
+.ul2{
+  font-family: "ABeeZee", sans-serif;
+    font-size: 16px;
+     line-height: 1.6;
+}
+.ol1{
+  font-family: "ABeeZee", sans-serif;
+    font-size: 16px;
+     line-height: 1.6;
+}
+.divider {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  margin: 0;
+}
+.p2{
+  font-family: "ABeeZee", sans-serif;
+    font-size: 16px;
+}
+.nutrition-row {
+  display: flex;
+  font-family: "ABeeZee", sans-serif;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+.label {
+  color: #333;
+  
+}
+
+.value {
+  color: #780303;
+  font-weight: bold;
+  
+  
+}
